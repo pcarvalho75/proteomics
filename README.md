@@ -8,7 +8,11 @@ A Claude Code plugin marketplace for proteomics.
 claude plugin marketplace add pcarvalho75/proteomics
 ```
 
-Then install a plugin with `claude plugin install <plugin>@proteomics`.
+Then install the plugin:
+
+```
+claude plugin install proteomics@proteomics
+```
 
 ## Adding a plugin
 

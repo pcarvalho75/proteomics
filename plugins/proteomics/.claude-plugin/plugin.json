@@ -1,0 +1,14 @@
+{
+  "name": "proteomics",
+  "displayName": "Proteomics (Carvalho lab tools)",
+  "version": "0.1.0",
+  "description": "Guides Claude through the Carvalho lab's proteomics software: Orion DIA search, PatternLab for Proteomics, FamilyQuant and SCPBrowser for single-cell proteomics.",
+  "author": {
+    "name": "Paulo C. Carvalho",
+    "url": "https://github.com/pcarvalho75"
+  },
+  "homepage": "https://github.com/pcarvalho75/proteomics",
+  "repository": "https://github.com/pcarvalho75/proteomics",
+  "license": "MIT",
+  "keywords": ["proteomics", "mass-spectrometry", "dia", "single-cell", "patternlab", "orion", "familyquant", "scpbrowser"]
+}

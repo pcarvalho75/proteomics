@@ -7,5 +7,13 @@
     "description": "Claude Code plugins for proteomics",
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "proteomics",
+      "source": "./plugins/proteomics",
+      "description": "Guides for the Carvalho lab's proteomics software: Orion DIA, PatternLab, FamilyQuant and SCPBrowser.",
+      "version": "0.1.0",
+      "category": "science"
+    }
+  ]
 }
