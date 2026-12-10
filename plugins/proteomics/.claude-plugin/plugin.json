@@ -10,5 +10,17 @@
   "homepage": "https://github.com/pcarvalho75/proteomics",
   "repository": "https://github.com/pcarvalho75/proteomics",
   "license": "MIT",
-  "keywords": ["proteomics", "mass-spectrometry", "dia", "single-cell", "patternlab", "orion", "familyquant", "scpbrowser"]
+  "keywords": [
+    "proteomics",
+    "mass-spectrometry",
+    "dia",
+    "single-cell",
+    "patternlab",
+    "orion",
+    "familyquant",
+    "scpbrowser"
+  ],
+  "supportUrl": "https://github.com/pcarvalho75/proteomics/issues",
+  "documentationUrl": "https://github.com/pcarvalho75/proteomics/blob/main/plugins/proteomics/README.md",
+  "privacyPolicyUrl": "https://github.com/pcarvalho75/proteomics/blob/main/PRIVACY.md"
 }
