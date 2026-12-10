@@ -1,0 +1,11 @@
+{
+  "name": "proteomics",
+  "owner": {
+    "name": "pcarvalho75"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for proteomics",
+    "version": "0.1.0"
+  },
+  "plugins": []
+}
