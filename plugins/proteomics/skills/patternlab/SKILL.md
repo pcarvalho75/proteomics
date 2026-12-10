@@ -1,6 +1,6 @@
 ---
 name: patternlab
-description: Help with PatternLab for Proteomics (PatternLab V and 5.1), the Windows environment for shotgun proteomics: Comet search, SEPro filtering, quantitation and differential statistics. Use when the user asks how to install PatternLab, run a search or SEPro, prepare data for PatternLab, export to PatternLab (for example .sepr2 files or PLP exports from other lab tools), or how to cite it.
+description: "Help with PatternLab for Proteomics (PatternLab V and 5.1), the Windows environment for shotgun proteomics: Comet search, SEPro filtering, quantitation and differential statistics. Use when the user asks how to install PatternLab, run a search or SEPro, prepare data for PatternLab, export to PatternLab (for example .sepr2 files or PLP exports from other lab tools), or how to cite it."
 ---
 
 # PatternLab for Proteomics

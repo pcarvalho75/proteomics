@@ -1,6 +1,6 @@
 ---
 name: scpbrowser
-description: Help with SCPBrowser, the Windows desktop environment for single-cell proteomics: plates and cellenONE isolation images, image-based doublet QC, DIA-NN parquet or gene-matrix import, blank (negative control) background removal, cell-type classification, PCA/UMAP, GO enrichment and export to PatternLab. Use when the user asks how to set up or analyze a single-cell proteomics project in SCPBrowser or interpret its QC.
+description: "Help with SCPBrowser, the Windows desktop environment for single-cell proteomics: plates and cellenONE isolation images, image-based doublet QC, DIA-NN parquet or gene-matrix import, blank (negative control) background removal, cell-type classification, PCA/UMAP, GO enrichment and export to PatternLab. Use when the user asks how to set up or analyze a single-cell proteomics project in SCPBrowser or interpret its QC."
 ---
 
 # SCPBrowser

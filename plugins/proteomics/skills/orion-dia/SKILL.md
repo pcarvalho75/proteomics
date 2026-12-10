@@ -1,6 +1,6 @@
 ---
 name: orion-dia
-description: Help with Orion, the DIA proteomics search engine and result browser for Windows (Thermo Orbitrap/Astral RAW, Bruker timsTOF diaPASEF .d, centroided DIA mzML). Use when the user asks how to install, run or read results from Orion, about Parallax cross-run matching, Orion's FDR, calibration or system requirements, or which DIA files Orion accepts.
+description: "Help with Orion, the DIA proteomics search engine and result browser for Windows (Thermo Orbitrap/Astral RAW, Bruker timsTOF diaPASEF .d, centroided DIA mzML). Use when the user asks how to install, run or read results from Orion, about Parallax cross-run matching, Orion's FDR, calibration or system requirements, or which DIA files Orion accepts."
 ---
 
 # Orion DIA

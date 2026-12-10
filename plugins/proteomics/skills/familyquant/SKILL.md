@@ -1,6 +1,6 @@
 ---
 name: familyquant
-description: Help with FamilyQuant 2, the Windows program that measures protein-family composition from database identifications (PatternLab .sepr2) and de novo peptide evidence (PEAKS, DeepNovo), with curated family panels and Word, Excel and HTML reports. Use when the user asks how to build or curate families, import a family list, run Quantify, read FamilyQuant results or troubleshoot it, for example in venom or other protein-family studies.
+description: "Help with FamilyQuant 2, the Windows program that measures protein-family composition from database identifications (PatternLab .sepr2) and de novo peptide evidence (PEAKS, DeepNovo), with curated family panels and Word, Excel and HTML reports. Use when the user asks how to build or curate families, import a family list, run Quantify, read FamilyQuant results or troubleshoot it, for example in venom or other protein-family studies."
 ---
 
 # FamilyQuant 2
